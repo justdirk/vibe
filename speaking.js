@@ -55,6 +55,7 @@
 
   var f = document.getElementById("book"), m = document.getElementById("fmsg"), btn = document.getElementById("fbtn"), opened = Date.now();
   if (!f) return;
+  var label = btn.textContent; // each form keeps its own button text after a failed send
   function say(text, err) { m.hidden = false; m.className = "msg" + (err ? " err" : ""); m.textContent = text; m.scrollIntoView({ block: "nearest" }); }
   f.addEventListener("submit", function (ev) {
     ev.preventDefault();
@@ -64,12 +65,12 @@
     var missing = kind === "speaking" ? (!d.event_name || !d.event_date || !d.event_city || !d.name || !d.email || !d.message) : (!d.name || !d.email || !d.message);
     if (missing) { say(kind === "speaking" ? t.req : t.reqGeneral, true); return; }
     btn.disabled = true; btn.textContent = t.sending;
-    fetch("https://jbbvoajtbgzhxnbcpkcc.supabase.co/functions/v1/contact", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) })
+    fetch("https://aibertus.com/api/site-contact", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) })
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (x) {
         if (x.ok && x.j.ok) { say(t.ok); f.querySelectorAll("input,select,textarea,button").forEach(function (el) { el.disabled = true; }); }
-        else { say((x.j && x.j.error) || t.fail, true); btn.disabled = false; btn.textContent = t.btn; }
+        else { say(x.j && x.j.error === "missing" ? (kind === "speaking" ? t.req : t.reqGeneral) : t.fail, true); btn.disabled = false; btn.textContent = label; }
       })
-      .catch(function () { say(t.fail, true); btn.disabled = false; btn.textContent = t.btn; });
+      .catch(function () { say(t.fail, true); btn.disabled = false; btn.textContent = label; });
   });
 })();
