@@ -4,7 +4,7 @@ import re, glob, html, json, os, sys
 
 ROOT = os.getcwd()
 assert os.path.isfile("CNAME") and open("CNAME").read().strip() == "dirk.it", "run from the vibe repo root"
-TODAY = "2026-09-02"
+TODAY = "2027-01-01"
 BUNDLE_OLD = "8x2cN515hbyQ3e2eYpfw40a"
 BUNDLE_NEW = "fZu7sL3dpbyQ4i69E5fw404"
 
@@ -37,7 +37,7 @@ def footer_html(loc):
             "      <div class=\"footrow\">" + "\n      ".join(main) + "</div>\n"
             "      <div class=\"footrow\"><span class=\"footlbl\">" + l["tools"] + "</span>" + "\n      ".join(tools) + "</div>\n"
             "    </div>\n"
-            f"    <div style=\"font-size:13px;color:#8A8478\">© 2026 Dirk Ahlborn · <a href=\"{home}\" style=\"color:#E0B15C\">dirk.it</a></div>\n"
+            f"    <div style=\"font-size:13px;color:#8A8478\">© 2027 Dirk Ahlborn · <a href=\"{home}\" style=\"color:#E0B15C\">dirk.it</a></div>\n"
             "  </footer>")
 
 TOOLS = {  # localized Founder Toolkit section (EN is already in index.html)
@@ -53,15 +53,15 @@ TOOLS = {  # localized Founder Toolkit section (EN is already in index.html)
    p="Los cursos enseñan el playbook. Estas herramientas lo ejecutan. Todo lo que construyes — tu problema, tu cliente, tu mensaje probado, tu modelo de negocio — viaja con tu login como tu Founder File, así cada herramienta sigue donde la anterior lo dejó.",
    sf="Tu empresa, lista para usar. Constitución en 15 países, banca, tu dominio — y un equipo de IA que lleva el día a día. Tú apruebas todo.",
    dna="Tu perfil de fundador: 72 preguntas, 12 dimensiones. Descubre para qué estás hecho — y compara perfiles con un posible cofundador antes de comprometerte.",
-   rmx="Una idea, jugada a través de 110 modelos de negocio — puntuados según tú, tu problema y el mercado. Quédate con dos supervivientes y defiéndelos.",
+   rmx="Una idea, puesta a prueba en 110 modelos de negocio — puntuados en función de ti, de tu problema y del mercado. Quédate con dos supervivientes y defiéndelos.",
    pd="Convierte entrevistas reales con clientes en un mensaje probado con prospectos reales — y usa eso para presentarte a la prensa. Solo evidencia, nada inventado.",
-   ai="Tu espacio privado de IA — modelos frontera seleccionados con créditos semanales incluidos en los cursos. Pregunta lo que sea; construye lo que sea.",
+   ai="Tu espacio privado de IA — modelos de frontera seleccionados con créditos semanales incluidos en los cursos. Pregunta lo que sea; construye lo que sea.",
    cv="Tu data room para inversores: pitch deck, finanzas y documentos legales tras invitaciones seguras — con analítica página a página de lo que los inversores realmente leen."),
  "pt": dict(eyebrow="O Founder Toolkit", h2="Um Founder File. Cada ferramenta já conhece a sua empresa.",
    p="Os cursos ensinam o playbook. Estas ferramentas o executam. Tudo o que você constrói — seu problema, seu cliente, sua mensagem testada, seu modelo de negócio — viaja com o seu login como o seu Founder File, e cada ferramenta continua de onde a anterior parou.",
    sf="Sua empresa, pronta para usar. Abertura em 15 países, banco, seu domínio — e um time de IA que cuida do dia a dia. Você aprova tudo.",
    dna="Seu perfil de fundador: 72 perguntas, 12 dimensões. Saiba para o que você foi feito — e compare perfis com um possível cofundador antes de se comprometer.",
-   rmx="Uma ideia, jogada através de 110 modelos de negócio — pontuados contra você, seu problema e o mercado. Fique com dois sobreviventes e defenda-os.",
+   rmx="Uma ideia, testada em 110 modelos de negócio — avaliados em relação a você, ao seu problema e ao mercado. Fique com dois sobreviventes e defenda-os.",
    pd="Transforme entrevistas reais com clientes em uma mensagem testada com prospects reais — e use isso para falar com a imprensa. Só evidência, nada inventado.",
    ai="Seu espaço privado de IA — modelos de fronteira selecionados com créditos semanais incluídos nos cursos. Pergunte qualquer coisa; construa qualquer coisa.",
    cv="Seu data room para investidores: pitch deck, financeiro e documentos legais atrás de convites seguros — com analytics página a página do que os investidores realmente leem."),
@@ -69,7 +69,7 @@ TOOLS = {  # localized Founder Toolkit section (EN is already in index.html)
    p="I corsi insegnano il playbook. Questi strumenti lo eseguono. Tutto ciò che costruisci — il tuo problema, il tuo cliente, il tuo messaggio testato, il tuo modello di business — viaggia con il tuo login come Founder File, così ogni strumento riprende da dove l'altro ha lasciato.",
    sf="La tua azienda, pronta all'uso. Costituzione in 15 paesi, banca, il tuo dominio — e un team di IA che gestisce il quotidiano. Approvi tu ogni cosa.",
    dna="Il tuo profilo da founder: 72 domande, 12 dimensioni. Scopri per cosa sei fatto — e confronta i profili con un possibile cofondatore prima di impegnarti.",
-   rmx="Un'idea, giocata attraverso 110 modelli di business — valutati su di te, sul tuo problema e sul mercato. Tieni due sopravvissuti e difendili.",
+   rmx="Un'idea, messa alla prova con 110 modelli di business — valutati su di te, sul tuo problema e sul mercato. Tieni due sopravvissuti e difendili.",
    pd="Trasforma interviste reali ai clienti in un messaggio testato su prospect reali — e con quello presentati alla stampa. Solo evidenze, niente di inventato.",
    ai="Il tuo spazio IA privato — modelli frontier selezionati con crediti settimanali inclusi nei corsi. Chiedi qualsiasi cosa; costruisci qualsiasi cosa.",
    cv="La tua data room per investitori: pitch deck, finanze e documenti legali dietro inviti sicuri — con analytics pagina per pagina su ciò che gli investitori leggono davvero."),
@@ -115,7 +115,7 @@ META = {  # file → (title or None, description or None)
  "es/speaking/index.html": (None, "Más de 80 escenarios, de Davos a Austin. Conferencias sobre innovación, el futuro del transporte y empresas construidas con multitudes, por el fundador de HyperloopTT."),
  "it/ai/index.html": ("IA in Pratica — Dirk Ahlborn", "13 masterclass: scrittura, immagini, video, voce, app no-code e automazione con l'IA — fino al tuo primo incarico pagato. Include il tuo spazio IA personale."),
  "it/culinaris/index.html": (None, "Lezioni di cucina quotidiane in piccole dosi, streak e missioni vere — fino alla tecnica professionale. 5 corsi, 280+ lezioni in 5 lingue. Prime lezioni gratis."),
- "it/founder/index.html": ("Startup Founder: Da Zero al Lancio — Dirk Ahlborn", "14 masterclass sull'intero percorso del founder — idea, validazione, modello di business, go-to-market, raccolta fondi. Include Vault per business plan e pitch."),
+ "it/founder/index.html": ("Startup Founder: Da Zero al Lancio — Dirk Ahlborn", "14 masterclass sull'intero percorso del founder — idea, validazione, modello di business, go-to-market, raccolta di capitali. Include Vault per business plan e pitch."),
  "pt/ai/index.html": (None, "13 masterclasses: textos, imagens, vídeo, voz, apps no-code e automação com IA — até o seu primeiro trabalho pago. Inclui o seu próprio espaço de IA."),
  "pt/culinaris/index.html": (None, "Aulas diárias de culinária em doses rápidas, ofensivas e missões reais — até a técnica profissional. 5 cursos, 280+ aulas em 5 idiomas. Primeiras aulas grátis."),
  "pt/founder/index.html": ("Fundador de Startup: Do Zero ao Lançamento — Dirk Ahlborn", "14 masterclasses sobre toda a jornada do fundador — ideia, validação, modelo de negócio, go-to-market, captação. Inclui o Vault para seu plano e seu pitch."),
@@ -197,7 +197,7 @@ for path in sorted(glob.glob("**/*.html", recursive=True)):
 
     # I. speaking pages: one Person entity, lazy video
     if "/speaking/" in "/"+path:
-        s = s.replace('"jobTitle":"Keynote Speaker"', '"jobTitle":"Founder & CEO, HyperloopTT"')
+        s = s.replace('"jobTitle":"Keynote Speaker"', '"jobTitle":"Founder, HyperloopTT"')
         s = s.replace('<iframe src="https://www.youtube.com/embed/', '<iframe loading="lazy" src="https://www.youtube.com/embed/')
 
     save(path, s, orig)

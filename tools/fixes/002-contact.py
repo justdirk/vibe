@@ -18,6 +18,6 @@ for path in sorted(glob.glob("**/*.html", recursive=True)):
     open(path, "w", encoding="utf-8").write(s); changed += 1
 sm = open("sitemap.xml", encoding="utf-8").read()
 if "https://dirk.it/contact/" not in sm:
-    sm = sm.replace("</urlset>", "  <url><loc>https://dirk.it/contact/</loc><lastmod>2026-09-02</lastmod></url>\n</urlset>")
+    sm = sm.replace("</urlset>", "  <url><loc>https://dirk.it/contact/</loc><lastmod>2027-01-01</lastmod></url>\n</urlset>")
     open("sitemap.xml", "w", encoding="utf-8").write(sm); changed += 1
 print(f"{changed} files changed")

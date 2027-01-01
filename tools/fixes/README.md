@@ -19,15 +19,15 @@ Two things to know before changing it:
 | `002-contact.py` | Contact link in footers + `/contact/` in the sitemap |
 | `003-speaking-i18n.py` | **generates** `/speaking/` and `/{de,es,pt,it}/speaking/` from one template + per-locale strings — edit the strings here, not the pages. v2 layout (Sep 2026): cinematic hero, count-up numbers, stage marquee, numbered talks, pull-quotes; positioning is "founder, invited to speak" (no "keynote speaker" label, CTA "Invite Dirk") |
 | `004-chat-oss.py` | "Built on open source" section on `/chat/` |
+| `006-chat-layout.py` | feature list layout on `/chat/` |
 | `005-chat-gate.py` | `/chat/` ↔ gate wiring (Railway fallback URL, instant sign-in after Stripe via `/api/paid`, login redirect), canonicals on the app legal pages |
 
 Shared assets: `/site.css` (global), `/speaking.css` + `/speaking.js` (speaker + contact pages,
-form submission to the Supabase `contact` function, scroll reveal + count-up), `/a.js` (first-party analytics).
+form submission to Aibertus, scroll reveal + count-up), `/fonts.css` + `/fonts/` (self-hosted fonts), `/a.js` (statistics are off; removes the old visitor id).
 
 Backends the pages talk to:
 
-- Contact + speaking inquiries → `https://jbbvoajtbgzhxnbcpkcc.supabase.co/functions/v1/contact`
-  → table `contact_messages` (+ email via Resend when `RESEND_API_KEY` is set on the function).
+- Contact + speaking inquiries → `https://aibertus.com/api/site-contact` (Aibertus emails them to mail@dirk.it).
 - dirk.it AI gate (`/chat/`) → `https://gate.dirk.it/api/access` (service `gate` in `justdirk/ai/gate`,
   Railway project `librechat`), `https://gate-production-51c9.up.railway.app` as fallback.
-- Analytics → `.../functions/v1/track` → table `site_events`.
+- Analytics: none at the moment (see `/a.js`).

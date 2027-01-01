@@ -6,8 +6,7 @@
 <title>Culinaris — Aprende a cocinar en cinco minutos al día</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="description" content="Lecciones diarias de cocina en pequeñas dosis, rachas y misiones reales — hasta la técnica profesional. 5 cursos, 280+ lecciones, 5 idiomas. Primeras lecciones gratis.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts.css">
 <style>
   html,body{margin:0;padding:0;background:#0F1117;}
   body{font-family:'Outfit',sans-serif;color:#F2EEE4;-webkit-font-smoothing:antialiased;}
@@ -86,6 +85,7 @@
     <a href="#pricing" class="hov-green" style="background:#4ADE80;color:#0F1117;font-weight:600;font-size:15px;padding:10px 22px;border-radius:999px">Empieza gratis</a>
   </div>
 </nav>
+  <main>
 
 <!-- HERO -->
 <header id="top" style="max-width:1200px;margin:0 auto;padding:56px 32px 72px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:56px;align-items:center">
@@ -313,16 +313,16 @@
     <div style="background:#151926;border:1.5px solid #4ADE80;border-radius:14px;padding:32px;display:flex;flex-direction:column;gap:18px;position:relative;box-shadow:0 20px 60px rgba(74,222,128,.08)">
       <span style="position:absolute;top:-13px;left:32px;background:#4ADE80;color:#0F1117;font-size:12px;font-weight:600;padding:4px 14px;border-radius:999px">El más popular</span>
       <h3 style="font-family:'Fraunces',serif;font-weight:500;font-size:24px;margin:0">Curso individual</h3>
-      <p style="font-size:15px;line-height:1.7;color:#B9B4A9;margin:0">Desde $29 para empezar · 3 meses incluidos · luego $9.99/mes · cancela cuando quieras</p>
+      <p style="font-size:15px;line-height:1.7;color:#B9B4A9;margin:0">Desde $29 para empezar · 3 meses incluidos · luego $9,99/mes · cancela cuando quieras</p>
       <a href="#courses" class="hov-green" style="margin-top:auto;text-align:center;background:#4ADE80;color:#0F1117;font-weight:600;font-size:15px;padding:12px 24px;border-radius:999px">Elegir un curso</a>
     </div>
     <div style="background:#151926;border:1px solid #242A38;border-radius:14px;padding:32px;display:flex;flex-direction:column;gap:18px">
       <h3 style="font-family:'Fraunces',serif;font-weight:500;font-size:24px;margin:0">Todo</h3>
-      <p style="font-size:15px;line-height:1.7;color:#B9B4A9;margin:0">Los 5 cursos · <s style="color:#8a8f9d">$265</s> $149 para empezar · 3 meses incluidos · luego $12.99/mes — cinco cursos por el precio de tres</p>
+      <p style="font-size:15px;line-height:1.7;color:#B9B4A9;margin:0">Los 5 cursos · <s style="color:#8a8f9d">$265</s> $149 para empezar · 3 meses incluidos · luego $12,99/mes — cinco cursos por el precio de tres</p>
       <a href="https://buy.stripe.com/28E28r5lxeL29Cq3fHfw40b" class="hov-ghost" style="margin-top:auto;text-align:center;border:1px solid #242A38;color:#F2EEE4;font-weight:600;font-size:15px;padding:12px 24px;border-radius:999px">Lo quiero todo</a>
     </div>
   </div>
-  <p style="font-size:13.5px;color:#8a8f9d;margin:20px 0 0">Aceptamos tarjetas internacionales — los precios se muestran en tu moneda local al pagar.</p>
+  <p style="font-size:13.5px;color:#8a8f9d;margin:20px 0 0">Aceptamos tarjetas internacionales — el pago se hace en dólares estadounidenses.</p>
 </section>
 
 <!-- FAQ -->
@@ -351,7 +351,7 @@
       <button onclick="toggleFaq(this)" style="all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;padding:20px 24px;cursor:pointer;font-family:'Outfit',sans-serif;font-size:16.5px;font-weight:500;color:#F2EEE4">
         <span>¿Puedo pagar en mi moneda?</span><span class="faq-plus" style="color:#4ADE80;font-size:20px;flex:none">+</span>
       </button>
-      <p class="faq-a" style="font-size:15px;line-height:1.65;color:#B9B4A9;margin:0;padding:0 24px 20px;text-wrap:pretty">Sí — los precios se muestran en tu moneda local donde esté disponible, y aceptamos tarjetas internacionales al pagar.</p>
+      <p class="faq-a" style="font-size:15px;line-height:1.65;color:#B9B4A9;margin:0;padding:0 24px 20px;text-wrap:pretty">El pago se hace en dólares estadounidenses a través de Stripe, que acepta tarjetas de crédito internacionales.</p>
     </div>
   </div>
 </section>
@@ -367,6 +367,7 @@
 </section>
 
 <!-- FOOTER -->
+  </main>
 <footer style="border-top:1px solid #242A38">
   <div style="max-width:1200px;margin:0 auto;padding:44px 32px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap">
     <a href="#top" style="display:flex;align-items:center;gap:9px">
@@ -380,7 +381,7 @@
       <a href="mailto:mail@dirk.it" class="hov-text" style="color:#B9B4A9">Contacto</a>
     </div>
     <div style="display:flex;gap:6px;font-size:12.5px">
-      <a href="/es/culinaris/" style="padding:5px 10px;border-radius:999px;border:1px solid #242A38;color:#B9B4A9">EN</a>
+      <a href="/culinaris/" style="padding:5px 10px;border-radius:999px;border:1px solid #242A38;color:#B9B4A9">EN</a>
       <a href="/pt/culinaris/" style="padding:5px 10px;border-radius:999px;border:1px solid #242A38;color:#B9B4A9">PT</a>
       <a href="/es/culinaris/" style="padding:5px 10px;border-radius:999px;background:rgba(74,222,128,.12);color:#4ADE80;font-weight:600">ES</a>
       <a href="/de/culinaris/" style="padding:5px 10px;border-radius:999px;border:1px solid #242A38;color:#B9B4A9">DE</a>

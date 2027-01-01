@@ -14,11 +14,11 @@ if 'class="oss"' not in s:
     SEC = """  <section class="oss">
     <div class="eyebrow" style="font-size:12px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:#E0B15C">Built on open source</div>
     <h2>Open models, open tools. Nothing here locks you in.</h2>
-    <p class="lead" style="font-size:16px;line-height:1.6;color:#9B958A;margin:0;max-width:60ch">Every piece of the workspace is open source and self-hosted. You could run the same stack yourself — the course shows you how. What you pay for is the curation, the credits and the setup you don't have to do.</p>
+    <p class="lead" style="font-size:16px;line-height:1.6;color:#9B958A;margin:0;max-width:60ch">The workspace itself is open-source software that we host; the AI models are reached through a gateway. You could run the same stack yourself — the course shows you how. What you pay for is the curation, the credits and the setup you don't have to do.</p>
     <div class="ossgrid">
       <a href="https://github.com/danny-avila/LibreChat" rel="noopener"><b>LibreChat</b><span>the chat workspace</span></a>
       <a href="https://github.com/stackblitz-labs/bolt.diy" rel="noopener"><b>bolt.diy</b><span>the app builder</span></a>
-      <a href="https://github.com/ace-step/ACE-Step" rel="noopener"><b>ACE-Step 1.5</b><span>the music model (coming next)</span></a>
+      <a href="https://github.com/ACE-Step/ACE-Step-1.5" rel="noopener"><b>ACE-Step 1.5</b><span>the music model (coming next)</span></a>
       <a href="https://huggingface.co/moonshotai/Kimi-K2-Instruct" rel="noopener"><b>Kimi K2</b><span>frontier open model</span></a>
       <a href="https://huggingface.co/deepseek-ai" rel="noopener"><b>DeepSeek</b><span>reasoning model</span></a>
       <a href="https://huggingface.co/Qwen" rel="noopener"><b>Qwen3</b><span>fast model</span></a>
