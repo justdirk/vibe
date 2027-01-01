@@ -100,24 +100,24 @@ def tools_section(loc):
       + '    </div>\n  </section>\n  <!-- TOOLS:end -->\n')
 
 META = {  # file → (title or None, description or None)
- "ai/index.html": ("AI in Practice — Dirk Ahlborn", "13 hands-on masterclasses: writing, images, video, voice, no-code apps and automation — ending with your first paid AI gig. Workspace included. $79, then $20/mo."),
- "founder/index.html": ("Startup Founder: Zero to Launch — Dirk Ahlborn", "14 masterclasses on the full founder journey — idea, validation, business model, go-to-market, fundraising. Vault for plan and pitch included. $129, then $20/mo."),
- "culinaris/index.html": (None, "Bite-size daily cooking lessons, streaks and real kitchen missions — from home cook to pro technique. 5 courses, 280+ lessons in 5 languages. First lessons free."),
+ "ai/index.html": ("AI in Practice — Dirk Ahlborn", "13 hands-on masterclasses: writing, images, video, voice, no-code apps and automation — ending with your first paid AI gig. Workspace included."),
+ "founder/index.html": ("Startup Founder: Zero to Launch — Dirk Ahlborn", "14 masterclasses on the full founder journey — idea, validation, business model, go-to-market, fundraising. Vault for plan and pitch included."),
+ "culinaris/index.html": (None, "Bite-size daily cooking lessons, streaks and real kitchen missions — from home cook to pro technique. 5 courses, 280+ lessons in 5 languages."),
  "de/ai/index.html": ("KI in der Praxis — Dirk Ahlborn", "13 Masterclasses: Texte, Bilder, Video, Stimme, No-Code-Apps und Automatisierung mit KI — bis zu deinem ersten bezahlten KI-Auftrag. Eigener KI-Workspace inklusive."),
- "de/culinaris/index.html": (None, "Tägliche Kochlektionen in kleinen Häppchen, Streaks und echte Küchenmissionen — bis zur Profitechnik. 5 Kurse, 280+ Lektionen in 5 Sprachen. Erste Lektionen gratis."),
+ "de/culinaris/index.html": (None, "Tägliche Kochlektionen in kleinen Häppchen, Streaks und echte Küchenmissionen — bis zur Profitechnik. 5 Kurse, 280+ Lektionen in 5 Sprachen."),
  "de/founder/index.html": ("Startup-Gründer: Von null zum Launch — Dirk Ahlborn", "14 Masterclasses über die komplette Gründerreise — Idee, Validierung, Geschäftsmodell, Go-to-Market, Finanzierung. Inklusive Vault für Businessplan und Pitch."),
  "de/index.html": (None, "Dreißig Jahre Firmen aufbauen — von der Berliner Bank bis zum Hyperloop. Kurse, Keynotes und das Playbook: wie du im KI-Zeitalter startest, aufbaust und verdienst."),
  "es/ai/index.html": ("IA en la Práctica — Dirk Ahlborn", "13 masterclasses: textos, imágenes, vídeo, voz, apps no-code y automatización con IA — hasta tu primer encargo pagado. Incluye tu propio espacio de IA."),
  "es/courses/index.html": (None, "Playbooks, no clases teóricas. IA en la Práctica — y Fundador de Startup: De Cero al Lanzamiento. Impartidos por el fundador de HyperloopTT."),
- "es/culinaris/index.html": (None, "Lecciones diarias de cocina en pequeñas dosis, rachas y misiones reales — hasta la técnica profesional. 5 cursos, 280+ lecciones, 5 idiomas. Primeras lecciones gratis."),
+ "es/culinaris/index.html": (None, "Lecciones diarias de cocina en pequeñas dosis, rachas y misiones reales — hasta la técnica profesional. 5 cursos, 280+ lecciones, 5 idiomas."),
  "es/founder/index.html": ("Fundador de Startup: De Cero al Lanzamiento — Dirk Ahlborn", "14 masterclasses sobre todo el camino del fundador — idea, validación, modelo de negocio, salida al mercado, financiación. Incluye Vault para tu plan y tu pitch."),
  "es/index.html": (None, "Treinta años construyendo empresas — de la banca en Berlín al Hyperloop. Cursos, conferencias y el playbook: cómo empezar, construir y ganar en la era de la IA."),
  "es/speaking/index.html": (None, "Más de 80 escenarios, de Davos a Austin. Conferencias sobre innovación, el futuro del transporte y empresas construidas con multitudes, por el fundador de HyperloopTT."),
  "it/ai/index.html": ("IA in Pratica — Dirk Ahlborn", "13 masterclass: scrittura, immagini, video, voce, app no-code e automazione con l'IA — fino al tuo primo incarico pagato. Include il tuo spazio IA personale."),
- "it/culinaris/index.html": (None, "Lezioni di cucina quotidiane in piccole dosi, streak e missioni vere — fino alla tecnica professionale. 5 corsi, 280+ lezioni in 5 lingue. Prime lezioni gratis."),
+ "it/culinaris/index.html": (None, "Lezioni di cucina quotidiane in piccole dosi, streak e missioni vere — fino alla tecnica professionale. 5 corsi, 280+ lezioni in 5 lingue."),
  "it/founder/index.html": ("Startup Founder: Da Zero al Lancio — Dirk Ahlborn", "14 masterclass sull'intero percorso del founder — idea, validazione, modello di business, go-to-market, raccolta di capitali. Include Vault per business plan e pitch."),
  "pt/ai/index.html": (None, "13 masterclasses: textos, imagens, vídeo, voz, apps no-code e automação com IA — até o seu primeiro trabalho pago. Inclui o seu próprio espaço de IA."),
- "pt/culinaris/index.html": (None, "Aulas diárias de culinária em doses rápidas, ofensivas e missões reais — até a técnica profissional. 5 cursos, 280+ aulas em 5 idiomas. Primeiras aulas grátis."),
+ "pt/culinaris/index.html": (None, "Aulas diárias de culinária em doses rápidas, ofensivas e missões reais — até a técnica profissional. 5 cursos, 280+ aulas em 5 idiomas."),
  "pt/founder/index.html": ("Fundador de Startup: Do Zero ao Lançamento — Dirk Ahlborn", "14 masterclasses sobre toda a jornada do fundador — ideia, validação, modelo de negócio, go-to-market, captação. Inclui o Vault para seu plano e seu pitch."),
 }
 PRIVACY_LABEL = {"en":"Privacy","de":"Datenschutz","es":"Privacidad","pt":"Privacidade","it":"Privacy"}
