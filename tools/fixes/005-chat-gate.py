@@ -16,6 +16,8 @@ changed = 0
 def edit(path, pairs):
     global changed
     s = open(path, encoding="utf-8").read(); o = s
+    if path == "chat/index.html" and "about=workspace" in s:
+        return  # sales are closed: the sign-in form is off the page on purpose
     for a, b in pairs:
         if b in s:
             continue

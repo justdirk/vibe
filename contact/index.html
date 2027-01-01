@@ -93,6 +93,10 @@
     <div style="font-size:13px;color:#8A8478">© 2027 Dirk Ahlborn · <a href="/" style="color:#E0B15C">dirk.it</a></div>
   </footer>
 </div>
+<script>
+(function(){var a=new URLSearchParams(location.search).get('about'),n={ai:'AI in Practice',founder:'Startup Founder: Zero to Launch',bundle:'both courses',culinaris:'the Culinaris courses',workspace:'dirk.it AI'}[a];
+if(!n)return;var m=document.querySelector('#book textarea'),t=document.querySelector('#book select');m.value='Please tell me when '+n+(a==='bundle'||a==='culinaris'?' open':' opens')+'.';if(a==='workspace')t.value='dirk.it AI';})();
+</script>
 <script src="/speaking.js?v=20270101" defer></script>
 <script defer src="/a.js"></script>
 </body>

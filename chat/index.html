@@ -55,7 +55,7 @@
 <meta name="twitter:title" content="dirk.it AI — your private AI workspace">
 <meta name="twitter:description" content="Chat with curated frontier models, build apps in plain language, weekly credits included. Included for course students; $20/€20 a month for everyone else.">
 <meta name="twitter:image" content="https://d2ol7oe51mr4n9.cloudfront.net/user_3F0So49nurWetb0sObRtCUzVKwQ/8997d3e1-8994-4dfd-b3e1-b21fbc813d85.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"dirk.it AI","description":"Private AI workspace: chat with curated frontier models, build apps in plain language, weekly credits included.","brand":{"@type":"Person","name":"Dirk Ahlborn"},"offers":{"@type":"Offer","price":"20","priceCurrency":"USD","url":"https://dirk.it/chat/","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"dirk.it AI","description":"Private AI workspace: chat with curated frontier models, build apps in plain language, weekly credits included.","brand":{"@type":"Person","name":"Dirk Ahlborn"},"offers":{"@type":"Offer","price":"20","priceCurrency":"USD","url":"https://dirk.it/chat/","availability":"https://schema.org/OutOfStock"}}</script>
 <!-- SEO:end -->
 </head>
 <body>
@@ -92,14 +92,10 @@
 
     <div class="card" id="access">
       <div class="price"><b>$20</b><span>or €20 · per month</span></div>
-      <p><strong style="color:#F2EFE9">Taking a course? It's included.</strong> Enter the email you enrolled with and we'll send your sign-in link — no card needed.</p>
+      <p><strong style="color:#F2EFE9">Taking a course? It's included.</strong></p>
       <div id="notice" hidden></div>
-      <form id="f" style="display:flex;flex-direction:column;gap:12px">
-        <label for="email">Your email</label>
-        <input id="email" type="email" name="email" autocomplete="email" required placeholder="you@company.com">
-        <button id="go" type="submit">Continue →</button>
-        <div class="small">Students get a one-time sign-in link by email. Everyone else goes to a secure Stripe checkout, then gets the same link. Already set a password? <a href="https://chat.dirk.it/login">Sign in at chat.dirk.it</a>.</div>
-      </form>
+      <div class="msg">The AI workspace is closed at the moment. It opens again with the next course start.</div>
+      <a class="btnGold" style="text-align:center" href="/contact/?about=workspace">Tell me when it opens</a>
     </div>
   </section>
 
@@ -147,40 +143,6 @@
     <div style="font-size:13px;color:#8A8478">© 2027 Dirk Ahlborn · <a href="/" style="color:#E0B15C">dirk.it</a></div>
   </footer>
 </div>
-<script>
-(function(){
-  var GATES=['https://gate.dirk.it','https://gate-production-51c9.up.railway.app'];
-  var q=new URLSearchParams(location.search), n=document.getElementById('notice'), f=document.getElementById('f'), b=document.getElementById('go'), e=document.getElementById('email');
-  var next=q.get('next')==='build'?'build':'chat';
-  function say(t,err){n.hidden=false;n.className='msg'+(err?' err':'');n.textContent=t;}
-  function call(i,path,body){return fetch(GATES[i]+path,{method:'POST',headers:{'content-type':'application/json'},body:body}).catch(function(err){if(i+1<GATES.length)return call(i+1,path,body);throw err;});}
-  if(q.get('paid')){
-    say('Payment received — opening your workspace…');
-    var sid=q.get('session_id')||'';
-    if(/^cs_/.test(sid)){
-      call(0,'/api/paid',JSON.stringify({session_id:sid})).then(function(r){return r.json();}).then(function(j){
-        if(j.status==='go'&&j.url){location.replace(j.url);}
-        else{say('Payment received. Your sign-in link is on its way — check your inbox (and spam) for "Your dirk.it AI workspace is ready".');}
-      }).catch(function(){say('Payment received. Your sign-in link is on its way — check your inbox (and spam) for "Your dirk.it AI workspace is ready".');});
-    } else say('Payment received. Your sign-in link is on its way — check your inbox (and spam) for "Your dirk.it AI workspace is ready".');
-  }
-  if(q.get('expired'))say('That link has expired or was already used. Enter your email and we\'ll send a fresh one.',true);
-  if(q.get('inactive'))say('There\'s no active membership for that email. If you just cancelled, that\'s why — re-subscribe below to come back.',true);
-  if(next==='build')say('The app builder is for members. Enter your email to get a sign-in link that opens it.');
-  function post(i,body){return fetch(GATES[i]+'/api/access',{method:'POST',headers:{'content-type':'application/json'},body:body}).catch(function(err){if(i+1<GATES.length)return post(i+1,body);throw err;});}
-  f.addEventListener('submit',function(ev){
-    ev.preventDefault(); b.disabled=true; b.textContent='One moment…';
-    post(0,JSON.stringify({email:e.value,next:next,lang:(document.documentElement.lang||'en')}))
-      .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
-      .then(function(x){
-        if(x.ok&&x.j.status==='sent'){say('Check your inbox — we sent a one-time sign-in link to '+e.value+'. It works for 30 minutes.');f.hidden=true;}
-        else if(x.ok&&x.j.status==='checkout'&&x.j.url){say('Taking you to a secure checkout…');location.href=x.j.url;}
-        else if(x.ok&&x.j.status==='login'&&x.j.url){say('You already have a workspace — taking you to sign in…');location.href=x.j.url;}
-        else{say(x.j.error||'Something went wrong. Write to mail@dirk.it and we\'ll sort it out.',true);b.disabled=false;b.textContent='Continue →';}
-      }).catch(function(){say('The sign-in service isn\'t live yet — write to mail@dirk.it and we\'ll set you up by hand.',true);b.disabled=false;b.textContent='Continue →';});
-  });
-})();
-</script>
 <script defer src="/a.js"></script>
 </body>
 </html>
